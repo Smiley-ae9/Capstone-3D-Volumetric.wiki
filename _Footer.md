@@ -1,5 +1,5 @@
 # Team members 
-Artuo Espino
+Arturo Espino
 
 Sean Schorzman
 
@@ -9,4 +9,5 @@ Zheliang Zhang
 
 # Documents
 [[413-Project Schedule]]
+
 [[ Bill of Material-Display Module]]
